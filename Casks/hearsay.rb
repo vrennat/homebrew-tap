@@ -1,6 +1,6 @@
 cask "hearsay" do
-  version "0.2.0"
-  sha256 "ec58fe07ca720827049947e46c31cb87ff61c4c26b67099363e9b4df35e34c86"
+  version "0.2.1"
+  sha256 "4a147ff05ea45ecc7966e7d5d6c225a785657c628b60f0d925f8f0d72464eb0d"
 
   url "https://github.com/vrennat/hearsay/releases/download/v#{version}/Hearsay-#{version}.zip"
   name "Hearsay"
